@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0a0a0a" />
+  <rect x="0" y="0" width="1200" height="10" fill="#f2c200" />
+  <text x="80" y="300" font-family="Arial, sans-serif" font-size="88" font-weight="700" fill="#f2efe7">Рауан Абулханов</text>
+  <text x="80" y="370" font-family="Arial, sans-serif" font-size="36" fill="#f2c200">разработчик сайтов</text>
+  <text x="80" y="560" font-family="Arial, sans-serif" font-size="24" fill="#8a93a6">rauan-abulkhanov.vercel.app</text>
+</svg>

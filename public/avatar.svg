@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Портрет-заглушка Рауана Абулханова">
+  <rect width="400" height="400" fill="#0a0a0a" />
+  <circle cx="200" cy="160" r="90" fill="#141312" stroke="#f2c200" stroke-width="2" />
+  <path d="M60 380c10-90 70-140 140-140s130 50 140 140z" fill="#141312" stroke="#8a93a6" stroke-width="2" />
+  <circle cx="200" cy="160" r="90" fill="none" stroke="#f2c200" stroke-width="2" stroke-dasharray="6 10" />
+  <text x="200" y="230" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#8a93a6">
+    заглушка — заменить на фото
+  </text>
+</svg>
