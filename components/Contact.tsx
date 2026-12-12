@@ -14,27 +14,27 @@ export default function Contact() {
 
       <div className="flex flex-col gap-6 border-t border-line pt-10">
         <a
-          href="https://t.me/rauancore"
+          href="https://wa.me/77783464653"
           target="_blank"
           rel="noopener noreferrer"
           data-magnetic
           className="group flex items-center justify-between border-b border-line pb-6 transition-colors duration-300"
         >
           <span className="font-display text-clamp1 leading-none text-paper transition-colors duration-300 group-hover:text-volt">
-            Telegram
+            Whatsapp
           </span>
           <span className="hidden font-body text-lg text-steel sm:block">{t.contact.telegram}</span>
         </a>
 
         <a
-          href="https://youtube.com/@norwiie"
+          href="https://www.instagram.com/rauan.web"
           target="_blank"
           rel="noopener noreferrer"
           data-magnetic
           className="group flex items-center justify-between border-b border-line pb-6 transition-colors duration-300"
         >
           <span className="font-display text-clamp1 leading-none text-paper transition-colors duration-300 group-hover:text-volt">
-            YouTube
+            Instagram
           </span>
           <span className="hidden font-body text-lg text-steel sm:block">{t.contact.youtube}</span>
         </a>
