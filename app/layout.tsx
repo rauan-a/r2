@@ -83,7 +83,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     jobTitle: "Web Developer",
     url: SITE_URL,
     image: `${SITE_URL}/avatar.svg`,
-    sameAs: ["https://youtube.com/@norwiie", "https://t.me/rauancore"]
+    sameAs: ["https://www.instagram.com/rauan.web", "https://wa.me/77783464653
+"]
   };
 
   return (
